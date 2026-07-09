@@ -1,6 +1,6 @@
 <h3 align="center"><samp>Hello! I am <b><a rel="nofollow noopener noreferrer" target="_blank" href="https://briantru0ng.github.io/">Brian Truong</a></b></samp></h3><p align="center"><br>
   <samp>
-    「 Computer Science Bachelor of Science Student @ <b>Penn State University</b> 🐾 」<br>
+    「 Masters of Computer Science and Engineering Alumni @ <b>Penn State University</b> 🐾 」<br>
   </samp>
   </samp>
   Check out my <a rel="nofollow noopener noreferrer" target="_blank" href="https://briantru0ng.github.io/">Website</a><br>
