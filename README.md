@@ -3,7 +3,7 @@
     「 Masters of Computer Science and Engineering Alumni @ <b>Penn State University</b> 🐾 」<br>
   </samp>
   </samp>
-  Check out my <a rel="nofollow noopener noreferrer" target="_blank" href="https://briantru0ng.github.io/">Website</a><br>
+  Check out my <a rel="nofollow noopener noreferrer" target="_blank" href="https://briantruong.page">Website</a><br>
   </samp>
 </p>
 <samp>
